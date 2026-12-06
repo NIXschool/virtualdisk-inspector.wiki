@@ -5,6 +5,8 @@
 - [Installation](Installation)
 - [Usage](Usage)
 - [Encrypted volumes](Encrypted-Volumes)
+- [Comparing volumes](Compare)
+- [Archives](Archives)
 - [Command line](Command-Line)
 - [FAQ](FAQ)
 
@@ -13,6 +15,8 @@
 - [Installation](Installation-de)
 - [Bedienung](Bedienung)
 - [Verschlüsselte Volumes](Verschluesselte-Volumes)
+- [Volumes vergleichen](Vergleichen)
+- [Archive](Archive)
 - [Kommandozeile](Kommandozeile)
 - [FAQ](FAQ-de)
 
