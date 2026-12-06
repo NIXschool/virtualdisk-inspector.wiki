@@ -12,10 +12,11 @@ swap. Right-click → *Save as raw image (.img)* exports it for other tools.
 **“LVM PV (volume group incomplete?)”** – the LVM volume group spans several disks. Open the `.ovf` (or all disks of the
 VM) instead of a single `.vmdk`.
 
-**QCOW2 images** (Proxmox, KVM/libvirt) are supported, including compressed images and backing-file chains – keep the backing files in the same folder. Encrypted QCOW2 is not supported yet: `qemu-img convert --object secret,id=s0,data=… --image-opts … -O qcow2 plain.qcow2` first.
+**QCOW2 images** (Proxmox, KVM/libvirt) are supported, including compressed images and backing-file chains – keep the backing files in the same folder. LUKS-encrypted QCOW2 images are unlocked like other encrypted volumes (double-click “Encrypted QCOW2 disk”).
 
-**BitLocker** volumes are detected but cannot be unlocked yet. Unlock them in Windows or decrypt them first
-(`manage-bde -off`).
+**BitLocker** volumes are unlocked with the password, the 48-digit recovery key or a .BEK key file. A volume protected
+by the TPM only cannot be unlocked outside its computer – use its recovery key (Microsoft account → *Devices* → *BitLocker
+recovery keys*, Active Directory/Entra ID, or the printout).
 
 **Some files are “Symlink (broken)”.** The link points outside the volume or to virtual file systems like `/proc` – for
 example `/etc/mtab`. These are skipped when extracting and listed in the report.
